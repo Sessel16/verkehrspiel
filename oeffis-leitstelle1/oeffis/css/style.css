@@ -1,0 +1,39 @@
+:root{--bg:#161b22;--pn:#1f2630;--ln:#323c4a;--tx:#e8ecf1;--ac:#f5b800}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;background:var(--bg);color:var(--tx);font:14px/1.4 "Bahnschrift","Segoe UI",Arial,sans-serif}
+header{display:flex;gap:10px;align-items:center;padding:8px 12px;background:var(--pn);border-bottom:2px solid var(--ac);flex-wrap:wrap}
+.logo{font-size:18px;color:var(--ac);margin-right:8px}
+input{background:var(--bg);color:var(--tx);border:1px solid var(--ln);padding:6px 8px;border-radius:3px}
+button{background:#2b3544;color:var(--tx);border:1px solid var(--ln);padding:6px 10px;border-radius:3px;cursor:pointer}
+button:hover{border-color:var(--ac)}button.on{background:var(--ac);color:#111;border-color:var(--ac)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--ac)}
+#money{margin-left:auto;font-weight:700;font-size:16px}#clock{opacity:.8}
+main{flex:1;display:flex;min-height:0}
+aside{width:270px;padding:10px;background:var(--pn);overflow:auto}
+aside h3{margin:12px 0 6px;font-size:13px;color:var(--ac)}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+#hint{opacity:.8;font-size:13px}
+#map{flex:1}
+.ln{border-left:6px solid;padding:6px 8px;margin-bottom:6px;background:var(--bg)}
+.ln small{display:block;opacity:.7}
+.veh{width:14px;height:14px;border:2px solid #fff;border-radius:3px;box-shadow:0 0 4px #000}
+.stopm{width:22px;height:22px;background:#ffd400;color:#0a7a35;border:2px solid #0a7a35;border-radius:50%;font:700 14px/18px Arial,sans-serif;text-align:center;box-shadow:0 0 3px #0008}
+.stopm.sel{background:#0a7a35;color:#ffd400;border-color:#111}
+#toast{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:#000c;padding:8px 14px;border-radius:4px;border:1px solid var(--ac);display:none;z-index:9999}
+@media(max-width:700px){main{flex-direction:column}aside{width:100%;max-height:40%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+aside{width:290px;padding:0;display:flex;flex-direction:column}
+aside section{padding:12px 14px;border-bottom:1px solid var(--ln)}
+aside h3{margin:0 0 2px;font-size:15px;color:var(--tx);display:flex;align-items:center;gap:8px}
+.sub{margin:0 0 10px;font-size:12px;opacity:.65}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.seg button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 4px;font-weight:600}
+.seg i{width:26px;height:6px;border-radius:3px}
+.seg button.on i{background:#111!important}
+.row{margin:10px 0 0}.go{background:var(--ac);color:#111;border-color:var(--ac);font-weight:700}
+#hint{margin:12px 14px;padding:8px 10px;background:var(--bg);border-left:4px solid var(--ac);font-size:13px;opacity:1}
+.cnt{background:var(--bg);border-radius:10px;padding:0 8px;font-size:12px;font-weight:400}
+#stoplist{max-height:180px;overflow:auto;display:flex;flex-direction:column;gap:4px}
+button.st{display:flex;align-items:center;gap:8px;text-align:left;width:100%;padding:5px 8px;background:var(--bg)}
+button.st i{width:10px;height:10px;border-radius:50%;flex:none}

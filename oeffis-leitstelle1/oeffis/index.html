@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Öffi-Leitstelle</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header>
+  <b class="logo">Öffi-Leitstelle</b>
+  <input id="city" placeholder="Stadt, z. B. Wien" value="Wien"><button id="load">Stadt laden</button>
+  <span id="money">0 €</span><span id="clock">Tag 1 06:00</span>
+  <span class="spd"><button data-s="1">1×</button><button data-s="5" class="on">5×</button><button data-s="20">20×</button><button data-s="60">60×</button></span>
+</header>
+<main>
+  <aside>
+  <section>
+    <h3>Haltestelle bauen</h3>
+    <p class="sub">4.000 € pro Haltestelle. Klicke danach auf ein Gleis.</p>
+    <div class="seg">
+      <button class="tool" data-tool="stop" data-m="tram"><i style="background:#e4572e"></i>Tram</button>
+      <button class="tool" data-tool="stop" data-m="subway"><i style="background:#2e86e4"></i>U-Bahn</button>
+      <button class="tool" data-tool="stop" data-m="rail"><i style="background:#2ea65a"></i>S-Bahn</button>
+    </div>
+  </section>
+  <section>
+    <h3>Linie bauen</h3>
+    <p class="sub">Wähle die Verkehrsart und klicke die Haltestellen der Reihe nach an.</p>
+    <div class="seg">
+      <button class="tool" data-tool="line" data-m="tram"><i style="background:#e4572e"></i>Tram</button>
+      <button class="tool" data-tool="line" data-m="subway"><i style="background:#2e86e4"></i>U-Bahn</button>
+      <button class="tool" data-tool="line" data-m="rail"><i style="background:#2ea65a"></i>S-Bahn</button>
+    </div>
+    <div class="row"><button id="finish" class="go" hidden>Linie fertig</button><button id="cancel" hidden>Abbrechen</button></div>
+  </section>
+  <p id="hint">Lade zuerst eine Stadt. Dann setzt du Haltestellen direkt auf die Gleise.</p>
+  <section><h3>Haltestellen <span id="nstops" class="cnt">0</span></h3><div id="stoplist"></div></section>
+  <section><h3>Linien</h3><div id="lines"></div></section>
+</aside>
+  <div id="map"></div>
+</main>
+<div id="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="js/graph.js"></script><script src="js/game.js"></script>
+</body></html>
